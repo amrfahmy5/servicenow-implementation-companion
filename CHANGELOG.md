@@ -12,4 +12,3 @@ All notable changes to this skill. Versions follow [Semantic Versioning](https:/
 - `references/platform-best-practices.md`
 - References: integrations, authentication, migration, ATF, update sets & deployment, reporting
 - Module skeletons: ITSM, CSM, LSD
-- Repo tooling: `sync.cmd`

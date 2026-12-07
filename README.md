@@ -24,11 +24,6 @@ servicenow-implementation-companion/
 ├── LICENSE
 ├── VERSION                           # current version (e.g. 0.1.0)
 ├── CHANGELOG.md                      # what changed in each version
-├── start-work.cmd                    # Windows: start a new branch from main
-├── sync.cmd                          # Windows: add + commit + pull + push the current branch
-├── release.cmd                       # Windows: bump version, merge into main, tag, build zip
-├── scripts/
-│   └── release.ps1                   # logic used by release.cmd
 ├── references/
 │   ├── platform-best-practices.md    # platform-wide best practices
 │   ├── modules/
@@ -63,16 +58,9 @@ servicenow-implementation-companion/
 
 Specific third-party systems (per module and general) will be added later.
 
-## Versioning and workflow (maintainers)
+## Versioning
 
-Versions follow Semantic Versioning: **MAJOR** (behaviour change) · **MINOR** (new reference/feature) · **PATCH** (fixes). The current version is in `VERSION`, in the `SKILL.md` header and in `CHANGELOG.md`.
-
-1. **Start work** - double-click `start-work.cmd`, enter a name (e.g. `itsm-module`) → creates `feature/itsm-module` from the latest `main`.
-2. **Work and save** - edit files, double-click `sync.cmd` as often as you like (pushes the branch, `main` is untouched).
-3. **Release** - when done, double-click `release.cmd` on the branch → choose patch/minor/major → it updates `VERSION`, `SKILL.md` and `CHANGELOG.md` (from the branch's commit messages), merges into `main`, creates tag `vX.Y.Z`, pushes, and builds `servicenow-implementation-companion-vX.Y.Z.zip` on the Desktop.
-4. **Publish** - on GitHub create a Release from the new tag and attach the zip; upload the same zip to claude.ai to update the skill.
-
-Write clear commit messages - they become the changelog.
+Versions follow Semantic Versioning: **MAJOR** (behaviour change) · **MINOR** (new reference/feature) · **PATCH** (fixes). The current version is in `VERSION`, in the `SKILL.md` header and in `CHANGELOG.md`. Each release is tagged `vX.Y.Z` and published under GitHub Releases with a ready-to-upload zip.
 
 ## Environments
 Dev → UAT → Pre-Prod (optional) → Production

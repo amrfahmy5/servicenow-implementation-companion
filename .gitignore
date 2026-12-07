@@ -1,0 +1,9 @@
+# Local maintainer tooling - not part of the skill
+*.cmd
+scripts/
+
+# OS / editor / OneDrive files
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
