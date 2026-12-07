@@ -19,12 +19,16 @@ It follows **OOB-first, upgrade-safe** practice and is organized by module.
 ## Structure
 ```
 servicenow-implementation-companion/
-├── SKILL.md                         # core: principles, onboarding, modes
+├── SKILL.md                          # core: principles, onboarding, modes
+├── README.md
+├── LICENSE
+├── sync.cmd                          # Windows: add + commit + pull + push in one click
 ├── references/
+│   ├── platform-best-practices.md    # platform-wide best practices
 │   ├── modules/
-│   │   ├── itsm.md
-│   │   ├── csm.md
-│   │   └── lsd.md
+│   │   ├── itsm.md                   # IT Service Management
+│   │   ├── csm.md                    # Customer Service Management
+│   │   └── lsd.md                    # Legal Service Delivery
 │   ├── integrations.md
 │   ├── authentication.md
 │   ├── migration.md
@@ -32,28 +36,24 @@ servicenow-implementation-companion/
 │   ├── update-sets-deployment.md
 │   └── reporting.md
 └── templates/
-    ├── migration-mapping-sheet
-    ├── integration-checklist
-    ├── cutover-plan
-    ├── deployment-checklist
-    ├── atf-test-plan
-    └── dashboard-design
+    └── README.md                     # list of planned deliverable templates
 ```
 
 ## Status
 | File | Status |
 |---|---|
 | SKILL.md | ✅ Draft |
-| references/modules/itsm.md | ⏳ Planned |
-| references/modules/csm.md | ⏳ Planned |
-| references/modules/lsd.md | ⏳ Planned |
-| references/integrations.md | ⏳ Planned |
-| references/authentication.md | ⏳ Planned |
-| references/migration.md | ⏳ Planned |
-| references/atf.md | ⏳ Planned |
-| references/update-sets-deployment.md | ⏳ Planned |
-| references/reporting.md | ⏳ Planned |
-| templates/* | ⏳ Planned |
+| references/platform-best-practices.md | ✅ Draft |
+| references/modules/itsm.md | 🚧 Structure only |
+| references/modules/csm.md | 🚧 Structure only |
+| references/modules/lsd.md | 🚧 Structure only |
+| references/integrations.md | ✅ Draft |
+| references/authentication.md | ✅ Draft |
+| references/migration.md | ✅ Draft |
+| references/atf.md | ✅ Draft |
+| references/update-sets-deployment.md | ✅ Draft |
+| references/reporting.md | ✅ Draft |
+| templates/* | 🚧 Planned |
 
 Specific third-party systems (per module and general) will be added later.
 

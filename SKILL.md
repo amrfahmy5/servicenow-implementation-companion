@@ -136,6 +136,7 @@ The user's environments are **Dev → UAT → Pre-Prod (not always present) → 
 
 | Topic | File |
 |---|---|
+| Platform-wide best practices (coding, Business Rules, client scripts, GlideRecord performance, ACLs/security, flows, catalog, notifications, portal, integrations, imports/CMDB, update sets, upgrades, cloning, ATF, reporting, data management) - **read before giving any technical recommendation** | `references/platform-best-practices.md` |
 | ITSM (Incident, Problem, Change, Request/Catalog, Knowledge, SLA, Major Incident) | `references/modules/itsm.md` |
 | CSM (Case, Accounts/Contacts/Consumers, Entitlements, Portal, Playbooks) | `references/modules/csm.md` |
 | Legal Service Delivery | `references/modules/lsd.md` |
@@ -147,6 +148,8 @@ The user's environments are **Dev → UAT → Pre-Prod (not always present) → 
 | Reports, dashboards, Performance Analytics | `references/reporting.md` |
 
 Module-specific integrations live in the module file; general integration method lives in `integrations.md`.
+
+Some reference files may still be marked **Status: Planned** (structure only). For those, answer from general ServiceNow knowledge plus `platform-best-practices.md`, and tell the user that part of the skill is not written yet.
 
 ## 10. Deliverables and templates
 
